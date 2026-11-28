@@ -75,13 +75,13 @@ export const caseStudyGroups: CaseStudyGroup[] = [
             "The chief executive wanted to understand AI well enough to make the calls himself, instead of relying on vendor pitches or a team still forming its own view.",
           work: "A standing weekly session on the AI decisions in front of him, covering which models to trust, what building would cost, and where the risks are.",
           result:
-            "He weighs AI proposals on how they actually work, and decides for himself where AI is worth applying across the company.",
+            "He weighs AI proposals on how they work, and decides for himself where AI is worth applying across the company.",
         },
         challenge:
           "The chief executive wanted to understand AI well enough to make the calls himself, instead of relying on vendor pitches. The decisions in front of him could not wait for a team still forming its own view.",
-        work: "A standing weekly session on the decisions actually on his desk. We cover how to judge which AI models to trust, when to build versus buy and what each costs, and where AI creates new risks for the company. Each session runs on checked research. I have no platform to sell, so the read stays honest.",
+        work: "A standing weekly session on the decisions in front of him. We cover how to judge which AI models to trust, when to build versus buy and what each costs, and where AI creates new risks for the company. Each session runs on checked research.",
         results: [
-          "A chief executive who can judge AI proposals on how they work, not on the pitch",
+          "A chief executive who can judge AI proposals on how they work",
           "Clearer calls on where AI is worth applying across the company, and where it is not",
         ],
       },
@@ -177,8 +177,8 @@ export const caseStudyGroups: CaseStudyGroup[] = [
         },
         format: ["2-week discovery sprint", "converted to a 6-month retainer"],
         challenge:
-          "The company had shipped real AI products, and no AI assistant recommended them. Buyers increasingly ask models what to use, and the company was absent from the answers.",
-        work: "A two-week discovery sprint. I built a custom visibility audit, tested how seven AI models saw the product across the queries buyers actually ask, found a zero percent mention rate and a blog invisible to AI crawlers, and traced the problem to how the content was structured.",
+          "The company had shipped AI products, and no AI assistant recommended them. Buyers increasingly ask models what to use, and the company was absent from the answers.",
+        work: "A two-week discovery sprint. I built a custom visibility audit, tested how seven AI models saw the product across the questions its buyers ask, found a zero percent mention rate and a blog invisible to AI crawlers, and traced the problem to how the content was structured.",
         results: [
           "90-day roadmap delivered with an executive brief and a measurement framework",
           "Converted into a six-month advisory retainer",
@@ -209,8 +209,8 @@ export const caseStudyGroups: CaseStudyGroup[] = [
         headline: "A campaign-setup agent, built and accepted milestone by milestone",
         format: ["agent and automation build", "milestone billed"],
         challenge:
-          "Campaign setup was manual work repeated across a global organization. Every hour spent standing a campaign up was an hour not spent on the campaign itself.",
-        work: "An AI campaign-setup agent with human review designed in from the start. It was built to execute through the organization's own CMS and messaging APIs, so it fits inside their systems rather than beside them.",
+          "Campaign setup was manual work, repeated for every campaign across a global organization.",
+        work: "An AI campaign-setup agent with human review designed in from the start. It was built to execute through the organization's own CMS and messaging APIs, so it works inside the systems the team already uses.",
         results: [
           "Agent built and accepted, milestone by milestone",
           "Human review at every step, so the agent never acts on its own",
