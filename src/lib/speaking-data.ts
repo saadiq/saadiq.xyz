@@ -25,7 +25,7 @@ export const appearances: Appearance[] = [
     venue:
       "Global product and engineering leadership offsite, a global research firm",
     date: "June 2026",
-    note: "Still being discussed two days later. The deck went to everyone who missed the room.",
+    note: "Still being discussed two days later. The deck was sent to everyone who wasn't there.",
   },
   {
     role: "Co-presenter",
