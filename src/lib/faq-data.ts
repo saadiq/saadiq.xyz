@@ -6,7 +6,7 @@ export const faqs = [
   {
     question: "What does an AI transformation consultant do?",
     answer:
-      "An AI transformation consultant helps a company go from owning AI tools to changing how its work gets done with them. I advise the CEO on what AI changes about the business and what to do next, find the problems worth solving first, and work with the product and technology teams until it's how the work gets done. When a working system answers the question faster than analysis, I build it with them.",
+      "An AI transformation consultant helps a company go from owning AI tools to changing how its work gets done with them. I advise the CEO on what AI changes about the business and what to do next, find the problems worth solving first, and work with the product and technology teams until it's how the work gets done. Some of that work is building agents with their teams.",
   },
   {
     question: "How does an engagement start?",
@@ -31,12 +31,12 @@ export const faqs = [
   {
     question: "Do you work remotely or on site?",
     answer:
-      "Both. Most of the work runs remotely over video, chat, and your team's own tools. I'm based in Brooklyn, NY, and come on site for talks, offsites, and working sessions where being in the room helps.",
+      "Both. Most of the work runs remotely over video, chat, and your team's own tools. I'm based in Brooklyn, NY, and come on site for talks, offsites, and working sessions where meeting in person helps.",
   },
   {
     question: "What size companies do you work with?",
     answer:
-      "Clients range from a Fortune 500 company, where I advise the chief executive, to founder-led businesses where I serve as the technical lead. What they share is a leader who wants AI working in the business and a team that hasn't gotten there yet.",
+      "Clients range from a Fortune 500 company, where I advise the chief executive, to founder-led businesses where I serve as the technical lead. In each, the leader wants AI working in the business and the team hasn't gotten there yet.",
   },
   {
     question: "How do you handle our data and security?",
@@ -46,6 +46,6 @@ export const faqs = [
   {
     question: "What happens when the engagement ends?",
     answer:
-      "Your team keeps running what was built. Every build ends with a handoff and the knowledge transfer your team needs to own and extend the system, and the people who'll own it are in the work from the start. Ongoing support is available if you want it.",
+      "Your team keeps running what was built. Every build ends with a handoff and the knowledge transfer your team needs to own and extend the system, and the people who'll own it work on it from the start. Ongoing support is available if you want it.",
   },
 ];

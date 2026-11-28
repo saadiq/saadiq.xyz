@@ -12,9 +12,9 @@ export const services = [
     format: ["monthly retainer · weekly sessions", "three-month initial term"],
     who: "For CEOs leading their companies through AI.",
     body:
-      "A standing weekly session on the topics you pick. What matters and what you can safely ignore, what competitors are doing, how to explain the plan to your team, how fast to push. Deep enough to get into mechanics, with source-verified research briefs between sessions. I have no platform to sell you, so the read stays honest.",
+      "A standing weekly session on the topics you pick. What matters and what you can safely ignore, what competitors are doing, how to explain the plan to your team, how fast to push. Deep enough to get into mechanics, with source-verified research briefs between sessions. I don't sell or resell any AI platform.",
     proof:
-      "Current engagements include weekly sessions with the chief executive of a Fortune 500 company and advisory to a senior technology leader navigating a company-wide rework of how the business operates and delivers its services.",
+      "Current engagements include weekly sessions with the chief executive of a Fortune 500 company and advisory to a senior technology leader running a company-wide rework of how the business operates and delivers its services.",
   },
   {
     slug: "talks",
@@ -25,9 +25,9 @@ export const services = [
     format: ["one session · in person or remote", "briefs · written, 1-2 weeks"],
     who: "For leadership teams that need a concrete picture of what AI changes about how they build.",
     body:
-      "A 30 to 45 minute talk built around live demos of real systems instead of slides. Your org sees working agents on actual business problems, then we take questions for as long as you want, and you keep a deck made to circulate. When a single decision needs depth rather than a room, I write executive briefs.",
+      "A 30 to 45 minute talk built around live demos of working systems instead of slides. Your org sees agents working on business problems, then we take questions for as long as you want, and you keep a deck made to circulate. For a single decision that needs more depth than a talk, I write an executive brief.",
     proof:
-      "A product-offsite talk for a global research firm was still being discussed two days later, and the deck went to everyone who missed the room. A panel on AI agents in a public library's AI literacy series drew about 80 people for live demos.",
+      "A product-offsite talk for a global research firm was still being discussed two days later, and the deck was sent to everyone who wasn't there. A panel on AI agents in a public library's AI literacy series drew about 80 people for live demos.",
   },
   {
     slug: "sprint",
@@ -38,7 +38,7 @@ export const services = [
     format: ["1-2 weeks · fixed fee", "ends with a scoped proposal"],
     who: "For executives who want AI working in their business but need to know which problems are worth solving first.",
     body:
-      "One to two weeks embedded in your company. I join your meetings, talk to your people, and learn your stack and your processes. The goal is finding where AI can move the business, and separating what's valuable from what's an expensive distraction. You end with a prioritized set of opportunities and a concrete, scoped proposal for the first project. The fee is fixed, so discovery can't balloon.",
+      "One to two weeks embedded in your company. I join your meetings, talk to your people, and learn your stack and your processes. The goal is to find where AI can change the business, and which ideas aren't worth what they cost. You end with a prioritized set of opportunities and a concrete, scoped proposal for the first project. The fee is fixed.",
     proof:
       "A two-week sprint for a database company tested how seven AI models saw their product, found a zero percent mention rate and a blog invisible to AI crawlers, and shipped a 90-day roadmap that turned into follow-on work.",
   },
@@ -64,7 +64,7 @@ export const services = [
     format: ["monthly retainer · weekly cadence", "starts with one scoped win"],
     who: "For founders of established companies who want a standing technical advisor who also ships, without the full-time hire.",
     body:
-      "I advise the founder on a weekly cadence and act as the de facto technical lead. Agents, integrations, and replatforms get shipped. Vendor and cost decisions get owned. Your team levels up along the way because they're in the work, not watching it. Engagements start with a scoped first project that stands on its own. The mandate grows from results.",
+      "I advise the founder on a weekly cadence and act as the de facto technical lead. I ship agents, integrations, and replatforms, and own the vendor and cost decisions. Your team builds alongside me, so they can run and extend the work. Engagements start with a scoped first project that stands on its own, and expand only after it delivers.",
     proof:
       "A year-plus engagement with a hospitality company grew from a single automation into voice and email agents and a full website replatform, and its non-technical founder now runs her own dev environment and merges her own pull requests. Three weeks embedded with a product team cut prototype iteration from weeks to about three hours.",
   },
