@@ -1,30 +1,22 @@
 @import "tailwindcss";
 
+@import "../../public/brand/tokens.css";
+
+/* Values live in public/brand/tokens.css; this only names them for Tailwind. */
 @theme {
-  /* Three ground planes, not one. Every page runs on continuous bg and sets
-     raised objects (.panel) on it. bg-surface is unused but kept because the
-     contrast figures reference it. bg-raise carries panels, quotes, tables,
-     and code. Warmed off pure neutral so the
-     ground sits in the same light as the type. */
-  --color-bg: #0b0a09;
-  --color-bg-surface: #131110;
-  --color-bg-raise: #1c1917;
-
-  /* Three text tiers: display, running prose, metadata. All clear WCAG AAA
-     on both bg (#0b0a09) and bg-surface (#131110). */
-  --color-text: #f2eee6;
-  --color-text-body: #cfc5b8;
-  --color-text-muted: #ab9d91;
-
-  --color-accent: #d4a843;
-  --color-accent-hover: #e8bd5a;
-  --color-rule: #2f2926;
-  --font-display: "Inter Tight", "Inter", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
-  --font-body: "Inter", system-ui, sans-serif;
-
-  /* The lift under panels, and under the photos that sit beside them. */
-  --shadow-panel: 0 32px 72px rgb(0 0 0 / 0.55);
+  --color-bg: var(--brand-bg);
+  --color-bg-surface: var(--brand-bg-surface);
+  --color-bg-raise: var(--brand-bg-raise);
+  --color-text: var(--brand-text);
+  --color-text-body: var(--brand-text-body);
+  --color-text-muted: var(--brand-text-muted);
+  --color-accent: var(--brand-accent);
+  --color-accent-hover: var(--brand-accent-hover);
+  --color-rule: var(--brand-rule);
+  --font-display: var(--brand-font-display);
+  --font-mono: var(--brand-font-mono);
+  --font-body: var(--brand-font-body);
+  --shadow-panel: var(--brand-shadow-panel);
 }
 
 html {

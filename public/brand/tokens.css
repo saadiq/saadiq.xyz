@@ -1,0 +1,38 @@
+/* Saadiq Industries brand tokens: the one place these values live.
+
+   Plain CSS so anything can load it. The site maps them into Tailwind in
+   src/styles/global.css, src/lib/og.ts parses them for the OG cards,
+   ~/dev/cards links this file by relative path, and ~/dev/journal's
+   scripts/sync-brand.ts checks the shared vocabulary (gold, font stacks,
+   mark) against it. The mark itself is saadiq-industries-mark.svg, beside
+   this file.
+
+   Change a value here, not in a consumer. */
+
+:root {
+  /* Three ground planes, not one. Every page runs on continuous bg and sets
+     raised objects (.panel) on it. bg-surface is unused but kept because the
+     contrast figures reference it. bg-raise carries panels, quotes, tables,
+     and code. Warmed off pure neutral so the ground sits in the same light
+     as the type. */
+  --brand-bg: #0b0a09;
+  --brand-bg-surface: #131110;
+  --brand-bg-raise: #1c1917;
+
+  /* Three text tiers: display, running prose, metadata. All clear WCAG AAA
+     on both bg (#0b0a09) and bg-surface (#131110). */
+  --brand-text: #f2eee6;
+  --brand-text-body: #cfc5b8;
+  --brand-text-muted: #ab9d91;
+
+  --brand-accent: #d4a843;
+  --brand-accent-hover: #e8bd5a;
+  --brand-rule: #2f2926;
+
+  --brand-font-display: "Inter Tight", "Inter", system-ui, sans-serif;
+  --brand-font-body: "Inter", system-ui, sans-serif;
+  --brand-font-mono: "JetBrains Mono", monospace;
+
+  /* The lift under panels, and under the photos that sit beside them. */
+  --brand-shadow-panel: 0 32px 72px rgb(0 0 0 / 0.55);
+}
