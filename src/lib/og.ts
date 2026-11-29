@@ -7,12 +7,24 @@ const fontsDir = join(process.cwd(), "src/assets/fonts");
 const interTightData = readFileSync(join(fontsDir, "InterTight-ExtraBold.ttf"));
 const interData = readFileSync(join(fontsDir, "Inter-Regular.ttf"));
 
+// Satori can't resolve CSS variables, so read the values out of the brand
+// tokens file that the site's stylesheet also imports.
+const TOKENS = Object.fromEntries(
+  [...readFileSync(join(process.cwd(), "public/brand/tokens.css"), "utf8").matchAll(/--brand-([\w-]+):\s*([^;]+);/g)].map(
+    ([, name, value]) => [name, value.trim()],
+  ),
+);
+function token(name: string): string {
+  const value = TOKENS[name];
+  if (!value) throw new Error(`public/brand/tokens.css has no --brand-${name}`);
+  return value;
+}
 const COLORS = {
-  bg: "#0b0a09",
-  text: "#f2eee6",
-  textMuted: "#ab9d91",
-  accent: "#d4a843",
-  rule: "#2f2926",
+  bg: token("bg"),
+  text: token("text"),
+  textMuted: token("text-muted"),
+  accent: token("accent"),
+  rule: token("rule"),
 };
 
 // The Saadiq Industries monogram, dark on a cream tile, as satori takes images.
