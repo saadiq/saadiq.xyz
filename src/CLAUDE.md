@@ -2,7 +2,9 @@
 
 Loaded when working under `src/`. Site-wide rules (homepage message, content rules, attribution, deploy) live in the root `CLAUDE.md`.
 
-## Color tokens (in `src/styles/global.css`)
+## Color tokens (in `public/brand/tokens.css`)
+
+The values live once, as plain `--brand-*` CSS variables in `public/brand/tokens.css` (served at `/brand/tokens.css`). `global.css` imports it and only maps the names into Tailwind's `@theme`; `og.ts` parses it for the OG cards; `~/dev/cards` links the served file; `~/dev/journal`'s `bun run sync-brand` checks the gold and font stacks against it. Change a value there, never in a consumer. Since the theme values are `var()`s, Tailwind's pre-`color-mix` fallback for opacity modifiers (`bg-bg/80`) is the opaque color; every current browser takes the `color-mix` path.
 
 Three ground planes and three text tiers. Neutrals are warmed off pure grey so the ground sits in the same light as the type.
 
