@@ -8,7 +8,7 @@ export const personSchema = {
   "name": "Saadiq Rodgers-King",
   "jobTitle": "AI Transformation Consultant",
   "description":
-    "AI transformation consultant with 20+ years in product and engineering. Princeton CS, MIT Sloan MBA. Advises the executives making AI decisions and works hands-on with their teams until AI is part of how the work gets done.",
+    "AI transformation consultant with 20+ years in product and engineering. Princeton CS, MIT Sloan MBA. Advises the executives making AI decisions and works hands-on with their teams until AI is part of how they build and ship.",
   "url": "https://saadiq.xyz/about",
   "image": {
     "@type": "ImageObject" as const,
